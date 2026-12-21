@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Travel Explorer</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="home">
+      <!-- TODO: Logo, navigation và số lượng trong giỏ -->
+      <nav class="navbar navbar-expand-lg container">
+        <a class="navbar-brand" href="#home"
+          ><img src="assets/images/logo.png" alt="Travel Explorer" height="40"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#catalog">Tour du lịch</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Liên hệ</a>
+            </li>
+          </ul>
+          <a href="#cart" class="btn btn-outline-primary"
+            >Giỏ hàng
+            <span id="cartCount" class="badge rounded-pill bg-warning text-dark"
+              >3
+            </span>
+          </a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
+        <div class="container">
+          <div class="hero-content">
+            <h1>Khám phá Việt Nam tuyệt đẹp</h1>
+            <p>Những hành trình đáng nhớ cho bạn.</p>
+            <a href="#catalog" class="btn btn-primary"
+              >Khám phá tour du lịch →</a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="catalog">
+        <!-- TODO: 3 cards theo mockup.png -->
+        <div class="container">
+          <h2 class="section-title text-center">Tour du lịch nổi bật</h2>
+          <div id="tourList" class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+              <article class="card tour-card h-100">
+                <img
+                  src="assets/images/halong.jpg"
+                  class="card-img-top"
+                  alt="Tour Hạ Long 2N1Đ"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Tour Hạ Long 2N1Đ</h3>
+                  <p class="card-text">
+                    Du thuyền, tham quan vịnh và hang động.
+                  </p>
+                  <p class="tour-price">2.990.000 đ</p>
+                  <button
+                    type="button"
+                    class="btn btn-primary w-100 add-to-cart"
+                    data-id="1"
+                  >
+                    + Thêm vào giỏ
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card tour-card h-100">
+                <img
+                  src="assets/images/hoian.jpg"
+                  class="card-img-top"
+                  alt="Tour Hội An 3N2Đ"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Tour Hội An 3N2Đ</h3>
+                  <p class="card-text">Phố cổ, làng nghề và ẩm thực đặc sắc.</p>
+                  <p class="tour-price">4.290.000 đ</p>
+                  <button
+                    type="button"
+                    class="btn btn-primary w-100 add-to-cart"
+                    data-id="2"
+                  >
+                    + Thêm vào giỏ
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card tour-card h-100">
+                <img
+                  src="assets/images/sapa.jpg"
+                  class="card-img-top"
+                  alt="Tour Sa Pa 3N2Đ"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Tour Sa Pa 3N2Đ</h3>
+                  <p class="card-text">
+                    Ruộng bậc thang, Fansipan và bản làng.
+                  </p>
+                  <p class="tour-price">4.990.000 đ</p>
+                  <button
+                    type="button"
+                    class="btn btn-primary w-100 add-to-cart"
+                    data-id="3"
+                  >
+                    + Thêm vào giỏ
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="cart">
+        <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
+      </section>
+      <section id="checkout">
+        <!-- TODO: Form thông tin khách hàng -->
+      </section>
+    </main>
+    <footer id="contact">
+      <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
+    </footer>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
