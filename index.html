@@ -67,7 +67,7 @@
             <div class="col">
               <article class="card tour-card h-100">
                 <img
-                  src="assets/images/halong.jpg"
+                  src="assets/images/item-01.jpg"
                   class="card-img-top"
                   alt="Tour Hạ Long 2N1Đ"
                 />
@@ -90,7 +90,7 @@
             <div class="col">
               <article class="card tour-card h-100">
                 <img
-                  src="assets/images/hoian.jpg"
+                  src="assets/images/item-02.jpg"
                   class="card-img-top"
                   alt="Tour Hội An 3N2Đ"
                 />
@@ -111,7 +111,7 @@
             <div class="col">
               <article class="card tour-card h-100">
                 <img
-                  src="assets/images/sapa.jpg"
+                  src="assets/images/item-03.jpg"
                   class="card-img-top"
                   alt="Tour Sa Pa 3N2Đ"
                 />
@@ -136,13 +136,153 @@
       </section>
       <section id="cart">
         <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
+         <div class="container">
+          <div class="row g-3">
+            <div class="col-lg-7">
+              <div class="cart-box h-100">
+                <h2>Giỏ đặt tour của bạn</h2>
+                <div class="table-responsive">
+                  <table class="table align-middle">
+                    <thead>
+                      <tr>
+                        <th>Tour du lịch</th>
+                        <th>Đơn giá</th>
+                        <th>Số khách</th>
+                        <th>Thành tiền</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody id="cartItems">
+                      <tr>
+                        <td>
+                          <img
+                            src="assets/images/item-01.jpg"
+                            alt="Tour Hạ Long 2N1Đ"
+                            width="36"
+                            height="28"/>Tour Hạ Long 2N1Đ
+                        </td>
+                        <td>2.990.000 đ</td>
+                        <td>
+                          <div class="quantity-control">
+                            <button type="button" class="btn btn-sm btn-light">−</button>
+                            <span>1</span>
+                            <button type="button" class="btn btn-sm btn-light">+</button>
+                          </div>
+                        </td>
+                        <td class="tour-price">2.990.000 đ</td>
+                        <td>
+                          <button type="button" class="btn btn-sm btn-link text-danger">Xóa</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <img
+                            src="assets/images/item-02.jpg"
+                            alt="Tour Hội An 3N2Đ"
+                            width="36"
+                            height="28"/>Tour Hội An 3N2Đ
+                        </td>
+                        <td>4.290.000 đ</td>
+                        <td>
+                          <div class="quantity-control">
+                            <button type="button" class="btn btn-sm btn-light">−</button>
+                            <span>2</span>
+                            <button type="button" class="btn btn-sm btn-light">+</button>
+                          </div>
+                        </td>
+                        <td class="tour-price">8.580.000 đ</td>
+                        <td>
+                          <button type="button" class="btn btn-sm btn-link text-danger">Xóa</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="cart-footer d-flex justify-content-between align-items-center">
+                  <button
+                    type="button"
+                    id="clearCart"
+                    class="btn btn-sm btn-outline-secondary">Xóa giỏ hàng
+                  </button>
+                  <h4>Tổng tiền:<span id="cartTotal">11.570.000 đ</span></h4>
+                </div>
+              </div>
+            </div>
       </section>
       <section id="checkout">
         <!-- TODO: Form thông tin khách hàng -->
+       <div class="col-lg-5">
+              <div class="checkout-box h-100">
+                <h2>Thông tin đặt tour</h2>
+                <form id="checkoutForm">
+                  <div class="mb-3">
+                    <label for="fullname" class="form-label">Họ và tên *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="fullname"
+                      name="fullname"
+                      placeholder="Nhập họ và tên"
+                      required/>
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email *</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      placeholder="name@example.com"
+                      required/>
+                  </div>
+                  <div class="mb-3">
+                    <label for="phone" class="form-label">Số điện thoại *</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      name="phone"
+                      placeholder="Nhập 10 chữ số"
+                      pattern="[0-9]{10}"
+                      maxlength="10"
+                      required/>
+                  </div>
+                  <button
+                    type="submit"
+                    class="btn btn-primary w-100">Đặt tour
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
     <footer id="contact">
       <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
+       <div class="container">
+        <div class="row">
+          <div class="col-md-5">
+            <h3>Travel Explorer</h3>
+            <p>Những hành trình đáng nhớ cho bạn.</p>
+          </div>
+          <div class="col-md-5">
+            <h3>Liên kết nhanh</h3>
+            <p><a href="#home">Trang chủ</a>·
+              <a href="#catalog">Tour du lịch</a>·
+              <a href="#contact">Liên hệ</a>
+            </p>
+          </div>
+          <div class="col-md-2">
+            <h3>Thông tin liên hệ</h3>
+            <p>Hà Nội, Việt Nam</p>
+          </div>
+        </div>
+        <hr />
+        <p class="text-center mb-0">
+          © 2026 Travel Explorer · CSE122 – Đại học Thủy Lợi
+        </p>
+      </div>
     </footer>
     <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
     <script src="js/app.js"></script>
